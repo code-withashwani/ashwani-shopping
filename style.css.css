@@ -43,20 +43,14 @@ a {
 }
 
 .head-logo {
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    display: block;
     flex: 0 0 150px;
     width: 150px;
-    height: 40px;
-    background-image: none;
-}
-
-.head-logo h2 {
-    color: #9f2089;
-    font-size: 22px;
-    font-weight: 700;
-    white-space: nowrap;
+    height: 35px;
+    background-image: url("./images/meeshoLogo.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
 }
 
 .search-bar {
